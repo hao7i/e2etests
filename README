@@ -1,5 +1,5 @@
-Helping to build end-to-end test using Protractor, Jasmine, Bluebird, and Webdirver for our Angular 1.x app in 2015-6 to 2015-12. 
-It's just a e2etests Repo, no business logics in here, got a permit to share this on my personal Github. 
+Helped build end-to-end tests using Protractor, Jasmine, Bluebird, and WebDriver for our Angular 1.x app from June 2015 to December 2015.
+It's just an e2e tests repo with no business logic in it. I got permission to share it on my personal GitHub.
 
 Installation Steps
 
@@ -10,12 +10,10 @@ Installation Steps
 To run
 grunt test
 
-To debug in webstorm
+Debugging in WebStorm
 working directory = cabernet\e2etests
 javascript file = node_modules/protractor/lib/cli.js
 application parameters = protractor.e2e.conf.js
-
-
 
 TODO:
 Screenrecord
