@@ -1,5 +1,5 @@
-Helped build end-to-end tests using Protractor, Jasmine, Bluebird, and WebDriver for our Angular 1.x app from June 2015 to December 2015.
-It's just an e2e tests repo with no business logic in it. I got permission to share it on my personal GitHub.
+I helped build end-to-end tests for our Angular 1.x app using Protractor, Jasmine, Bluebird, and Selenium WebDriver from June to December 2015.
+This is an e2e test repo only, with no business logic in it. I have permission to share it on my personal GitHub account.
 
 Installation Steps
 
